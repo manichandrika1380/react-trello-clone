@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<CheckListAdd> should renders without crashing 1`] = `
+<form>
+  <Input
+    autoFocus={true}
+    onChange={[Function]}
+    placeholder="Add checklist title"
+    spellCheck={false}
+    type="text"
+    value=""
+  />
+  <SubmitButton
+    disabled={true}
+    onClick={[Function]}
+  >
+    Add
+  </SubmitButton>
+</form>
+`;

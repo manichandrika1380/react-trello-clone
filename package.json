@@ -1,0 +1,52 @@
+{
+  "name": "react-trello-clone",
+  "version": "0.1.0",
+  "description": "A simple Trello clone based on React, Redux, React-dnd",
+  "author": "Yaroslav Afanasiev <yaroslav.afanassiev@gmail.com>",
+  "homepage": "https://approxipix.github.io/react-trello-clone/",
+  "license": "MIT",
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^1.2.17",
+    "@fortawesome/free-solid-svg-icons": "^5.8.1",
+    "@fortawesome/react-fontawesome": "^0.1.4",
+    "connected-react-router": "^6.4.0",
+    "history": "^4.9.0",
+    "normalizr": "^3.3.0",
+    "prop-types": "^15.7.2",
+    "react": "^16.8.3",
+    "react-beautiful-dnd": "^10.0.4",
+    "react-dom": "^16.8.3",
+    "react-redux": "^7.0.3",
+    "react-router": "^5.0.0",
+    "react-router-dom": "^5.0.0",
+    "react-router-redux": "^5.0.0-alpha.9",
+    "react-scripts": "^3.2.0",
+    "redux": "^4.0.1",
+    "styled-components": "^4.1.3"
+  },
+  "devDependencies": {
+    "enzyme": "^3.10.0",
+    "enzyme-adapter-react-16": "^1.15.1",
+    "enzyme-to-json": "^3.4.2",
+    "gh-pages": "^5.0.0",
+    "redux-mock-store": "^1.5.3"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "test:covarage": "npm run test --coverage",
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  },
+  "eslintConfig": {
+    "extends": "react-app"
+  },
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not ie <= 11",
+    "not op_mini all"
+  ]
+}
